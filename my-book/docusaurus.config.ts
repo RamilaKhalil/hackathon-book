@@ -83,9 +83,15 @@ const config: Config = {
       items: [
         {
           type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
+          sidebarId: 'module1Sidebar',
           position: 'left',
-          label: 'Tutorial',
+          label: 'Module 1',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'module2Sidebar',
+          position: 'left',
+          label: 'Module 2',
         },
         {to: '/blog', label: 'Blog', position: 'left'},
         {
@@ -102,8 +108,12 @@ const config: Config = {
           title: 'Docs',
           items: [
             {
-              label: 'Tutorial',
-              to: '/docs/intro',
+              label: 'Module 1: ROS 2 Basics',
+              to: '/docs/module-1/intro',
+            },
+            {
+              label: 'Module 2: Digital Twin (Gazebo & Unity)',
+              to: '/docs/module-2/intro',
             },
           ],
         },

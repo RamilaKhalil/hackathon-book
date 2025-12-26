@@ -29,6 +29,20 @@ const sidebars: SidebarsConfig = {
       ],
     },
   ],
+
+  // Manual sidebar for Module 2: The Digital Twin (Gazebo & Unity)
+  module2Sidebar: [
+    {
+      type: 'category',
+      label: 'Module 2: The Digital Twin (Gazebo & Unity)',
+      items: [
+        'module-2/intro',
+        'module-2/physics-gravity-collisions',
+        'module-2/unity-rendering-hri',
+        'module-2/sensor-simulation'
+      ],
+    },
+  ],
 };
 
 export default sidebars;

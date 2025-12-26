@@ -6,7 +6,13 @@
       "Bash(.specify/scripts/bash/create-new-feature.sh --number 1 --short-name \"ros2-robotics-module\" --json \"Module 1: The Robotic Nervous System (ROS 2)\nTarget audience: Students and developers with AI/computer science background exploring physical robotics\nFocus: Middleware for robot control, emphasizing ROS 2 fundamentals and integration for humanoid applications\nSuccess criteria:\n\nCovers 3 chapters: (1) ROS 2 Nodes, Topics, and Services; (2) Bridging Python Agents to ROS Controllers via rclpy; (3) URDF for Humanoid Robot Descriptions\nIncludes practical examples, code snippets, and diagrams for each chapter\nReader can set up a basic ROS 2 environment and simulate a simple humanoid after reading\nAll technical explanations accurate and referenced to official ROS documentation\n\nConstraints:\n\nChapter length: 10-20 Markdown pages each (including code and visuals)\nFormat: Docusaurus-compatible Markdown with frontmatter, sidebars, and embedded code blocks\nSources: Official ROS 2 docs, tutorials from ros.org, and open-source repos; current as of 2025\")",
       "Bash(.specify/scripts/bash/create-phr.sh --title \"ros2-educational-module-spec\" --stage \"spec\" --feature \"001-ros2-robotics-module\" --json)",
       "Bash(.specify/scripts/bash/setup-plan.sh --json)",
-      "Bash(npx create-docusaurus@latest my-book classic)"
+      "Bash(npx create-docusaurus@latest my-book classic)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh --json)",
+      "Bash(.specify/scripts/bash/create-phr.sh --title \"ros2-educational-module-implementation\" --stage \"green\" --feature \"001-ros2-robotics-module\" --json)",
+      "Bash(grep -E ^[0-9]+-gazebo-unity-digital-twin)",
+      "Bash(.specify/scripts/bash/create-phr.sh --title \"gazebo-unity-module-tasks\" --stage \"tasks\" --feature \"001-gazebo-unity-digital-twin\" --json)",
+      "Bash(tree my-book/docs)",
+      "Bash(curl -s http://localhost:3000/docs)"
     ]
   }
 }
