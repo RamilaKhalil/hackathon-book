@@ -1,55 +1,66 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Project Constitution: AI/Spec-Driven Book with Embedded RAG Chatbot
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+1. **Efficiency via Spec-Kit Plus and Claude Code**: Leverage advanced tooling for rapid, efficient development
+2. **Interactive, user-centric experience**: Prioritize user engagement and intuitive interaction
+3. **Reproducibility**: Ensure all code, configurations, and processes are fully documented
+4. **Reliability**: Build on established, proven tools and frameworks
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## Key Standards
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+1. **Official Documentation Compliance**: All implementations must trace back to official documentation and repositories
+2. **Content Format**: Markdown with code snippets in Docusaurus format
+3. **Originality**: 0% plagiarism; all content must be original or properly attributed
+4. **Chatbot Performance**: Response time under 5 seconds with accuracy on book content and user-selected text
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+## Technical Stack Requirements
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+- **Specification**: Spec-Kit Plus for structured development
+- **Development**: Claude Code for AI-assisted coding
+- **AI Integration**: OpenAI Agents/ChatKit SDKs
+- **Backend**: FastAPI for API services
+- **Database**: Neon Serverless Postgres for data storage
+- **Vector Storage**: Qdrant Cloud Free Tier for RAG functionality
+- **Documentation**: Docusaurus for the book site
+- **Deployment**: GitHub Pages for hosting
 
-### [PRINCIPLE_6_NAME]
+## Constraints
 
+- **Content Scope**: 50-100 Markdown pages (chapters, code examples, and appendices)
+- **Deployment**: Must use only free tiers of specified services
+- **Performance**: Chatbot must maintain <5s response time
+- **Accuracy**: 100% accuracy on 10 test queries across book content and selected text
+- **Deployment**: Zero deployment or integration errors
 
-[PRINCIPLE__DESCRIPTION]
+## Success Criteria
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+1. **Live Book**: Deployed on GitHub Pages with all content accessible
+2. **Functional Chatbot**: Embedded RAG chatbot working seamlessly
+3. **Query Accuracy**: 100% accuracy on 10 test queries (both book-wide and selected-text)
+4. **Error-Free Deployment**: Zero deployment or integration errors
+5. **Performance**: Meets all specified performance requirements
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Quality Assurance
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- All code must be properly documented with explanations
+- All content must be original or properly attributed
+- All implementations must follow best practices
+- All deployments must be tested across multiple environments
+- All chatbot responses must be validated for accuracy
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+- Changes to core architecture require explicit approval
+- All code contributions must pass review process
+- Performance benchmarks must be maintained
+- Documentation must be updated with each significant change
+- All dependencies must be tracked and managed appropriately
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+## Compliance
+
+- All code and content must comply with open source licenses
+- All AI usage must comply with OpenAI terms of service
+- All data handling must comply with privacy regulations
+- All deployments must follow security best practices
+- All documentation must be accessible and maintainable

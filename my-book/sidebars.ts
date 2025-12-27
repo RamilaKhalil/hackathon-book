@@ -43,6 +43,34 @@ const sidebars: SidebarsConfig = {
       ],
     },
   ],
+
+  // Manual sidebar for Module 3: The AI-Robot Brain (NVIDIA Isaac™)
+  module3Sidebar: [
+    {
+      type: 'category',
+      label: 'Module 3: The AI-Robot Brain (NVIDIA Isaac™)',
+      items: [
+        'module-3/intro',
+        'module-3/isaac-sim-photorealistic',
+        'module-3/isaac-ros-vslam-navigation',
+        'module-3/nav2-bipedal-planning'
+      ],
+    },
+  ],
+
+  // Manual sidebar for Module 4: Vision-Language-Action (VLA)
+  module4Sidebar: [
+    {
+      type: 'category',
+      label: 'Module 4: Vision-Language-Action (VLA)',
+      items: [
+        'module-4/intro',
+        'module-4/voice-to-action-whisper',
+        'module-4/cognitive-planning-llm',
+        'module-4/capstone-autonomous-humanoid'
+      ],
+    },
+  ],
 };
 
 export default sidebars;

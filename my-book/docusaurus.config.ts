@@ -93,6 +93,18 @@ const config: Config = {
           position: 'left',
           label: 'Module 2',
         },
+        {
+          type: 'docSidebar',
+          sidebarId: 'module3Sidebar',
+          position: 'left',
+          label: 'Module 3',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'module4Sidebar',
+          position: 'left',
+          label: 'Module 4',
+        },        
         {to: '/blog', label: 'Blog', position: 'left'},
         {
           href: 'https://github.com/facebook/docusaurus',

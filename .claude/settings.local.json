@@ -12,7 +12,9 @@
       "Bash(grep -E ^[0-9]+-gazebo-unity-digital-twin)",
       "Bash(.specify/scripts/bash/create-phr.sh --title \"gazebo-unity-module-tasks\" --stage \"tasks\" --feature \"001-gazebo-unity-digital-twin\" --json)",
       "Bash(tree my-book/docs)",
-      "Bash(curl -s http://localhost:3000/docs)"
+      "Bash(curl -s http://localhost:3000/docs)",
+      "Bash(find .. -name \"spec.md\" -exec grep -l \"NVIDIA Isaac\" {} ;)",
+      "Bash(mkdir -p my-book/docs/module-3 my-book/docs/module-4)"
     ]
   }
 }
